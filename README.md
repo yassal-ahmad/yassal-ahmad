@@ -1,42 +1,113 @@
-# Yassal Ahmad — Expert Backend Developer | Technical Project Manager (PMP®)
+<!-- 🔥 Animated Header -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=6C63FF&center=true&vCenter=true&width=800&lines=Full+Stack+Developer+%7C+AI+SaaS+Engineer;Technical+Project+Manager+(PMP®);Building+Scalable+Products+%7C+MVPs+%7C+Automation;Next.js+%7C+Python+%7C+AI+Integrations" />
+</p>
 
-I build scalable backend systems, secure APIs, and production-ready SaaS foundations.  
-I also lead delivery end-to-end to ship on time and reduce risk.
+<h1 align="center">Yassal Ahmad</h1>
+<h3 align="center">Full Stack Developer & Technical Project Manager (PMP®)</h3>
 
-**Focus:** Backend APIs • SaaS Platforms • AI/OpenAI Integrations • Cloud & DevOps • Reliability  
-**Location:** Riyadh, Saudi Arabia / Lahore, Pakistan  
-**Contact:** yassalahmad687@gmail.com | WhatsApp: +966543664833
+---
+
+## About Me
+
+I help startups and businesses build **AI-powered SaaS platforms, MVPs, and scalable web applications** — from idea → development → deployment.
+
+With 5+ years of experience, I combine **full stack engineering + technical project leadership** to deliver reliable, production-ready systems faster.
+
+Riyadh, Saudi Arabia / Lahore, Pakistan  
+yassalahmad687@gmail.com  
+WhatsApp: +966543664833 
+
+
+---
 
 ## What I Do
-- Design & build **REST/GraphQL APIs**, backend services, and system integrations
-- Deliver **secure, scalable** architectures (auth, RBAC, logging, monitoring)
-- Implement **AI workflows** (OpenAI integration, API orchestration)
-- Deploy on cloud with **Docker + CI/CD**, performance and reliability improvements
 
-## Core Stack
-**Backend:** Python (Django), Node.js (Express/NestJS)  
-**Databases:** PostgreSQL, MySQL, MongoDB, Redis  
-**Cloud/DevOps:** AWS, Docker, CI/CD, Nginx  
-**PM/Delivery:** Agile/Scrum, Roadmaps, Sprint Planning, Stakeholder Management
+- Build **end-to-end SaaS products** (frontend + backend + deployment)
+- Develop **AI-powered applications** (LLMs, OpenAI, automation systems)
+- Launch **MVPs fast** to validate startup ideas
+- Design **scalable architectures** for real users
+- Manage delivery using **Agile + PMP® frameworks**
+- Implement **automation workflows** to reduce manual effort
 
-## Featured Projects (Portfolio)
-- **Bizly** — Nuxt + Django + Flutter (APIs + delivery leadership)  
-  WebApp: https://mybizly.com/ | Landing: https://www.bizly.net/
-- **Ask Me Anything (AI Chatbot)** — OpenAI API + backend APIs + subscriptions  
-  Android: https://play.google.com/store/apps/details?id=evolly.ai.chatbot.chatgpt&hl=en
-- **PillDrop** — Healthcare platform (secure backend delivery)  
-  Website: https://pilldrop.co.nz/
-- **ZeroDocs** — SaaS subscription platform (billing APIs + optimization)  
-  Website: https://zerodocs.com/
-- **Checkmate Health** — Node/Nest + React + React Native (delivery + backend)  
-  Website: https://checkmate.health/
+---
+
+## Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,ts,js" />
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,fastapi" />
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase" />
+<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,vercel,gcp" />
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman" />
+
+</p>
+
+---
+
+## Featured Projects
+
+### 🔹 Bizly — SaaS Platform  
+Scalable SaaS platform with multi-device support  
+**Stack:** Nuxt.js, Django, Flutter  
+🌐 https://mybizly.com/
+
+---
+
+### 🔹 AI Chatbot Platform  
+AI chatbot with OpenAI integration & subscriptions  
+**Stack:** Python, Node.js, OpenAI  
+📱 https://play.google.com/store/apps/details?id=evolly.ai.chatbot.chatgpt  
+
+---
+
+### 🔹 PillDrop — Healthcare Platform  
+Secure healthcare system with scalable infrastructure  
+🌐 https://pilldrop.co.nz/
+
+---
+
+### 🔹 ZeroDocs — SaaS Platform  
+Subscription-based SaaS with optimized billing system  
+🌐 https://zerodocs.com/
+
+---
+
+## Project Management Expertise
+
+- ClickUp → Asana migration (zero data loss)
+- Monday.com workflow setup & automation
+- Agile backlog management & sprint planning
+- Stakeholder communication & delivery control
+
+---
 
 ## Certifications
-- PMP® – PMI
-- Cognitive Project Management in AI (CPMAI™)
-- Agile Foundations – PMI
-- Atlassian Agile Project Management
-- Certified Node.js Developer – Coursera
-- Senior Python Developer – Udemy
 
-> If you’re hiring for backend/API work or need technical delivery leadership: email me.
+- PMP® — Project Management Institute  
+- Cognitive Project Management in AI (CPMAI™)  
+- Agile Foundations — PMI  
+- Certified Node.js Developer  
+- Senior Python Developer  
+
+
+
+## Let's Work Together
+
+If you're building:
+
+✔ AI SaaS product  
+✔ MVP for your startup  
+✔ Automation system  
+✔ Scalable web application  
+
+I can help you plan, build, and launch it successfully.
+
+Email: yassalahmad687@gmail.com  
+WhatsApp: +966543664833  
+Portfolio: https://yassal.lovable.app/
