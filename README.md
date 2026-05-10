@@ -1,113 +1,324 @@
-<!-- 🔥 Animated Header -->
+<!-- ========================================= -->
+<!--              ANIMATED HEADER             -->
+<!-- ========================================= -->
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=6C63FF&center=true&vCenter=true&width=800&lines=Full+Stack+Developer+%7C+AI+SaaS+Engineer;Technical+Project+Manager+(PMP®);Building+Scalable+Products+%7C+MVPs+%7C+Automation;Next.js+%7C+Python+%7C+AI+Integrations" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=28&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=1000&lines=AI+Full+Stack+Developer+%7C+LLM+Engineer;Building+AI+SaaS+Platforms+%26+Automation+Systems;AI+Agents+%7C+RAG+Pipelines+%7C+Startup+MVPs;Next.js+%7C+Python+%7C+LangChain+%7C+OpenAI" />
 </p>
 
 <h1 align="center">Yassal Ahmad</h1>
-<h3 align="center">Full Stack Developer & Technical Project Manager (PMP®)</h3>
+
+<h3 align="center">
+AI Full Stack Developer • LLM Engineer • AI SaaS & Automation
+</h3>
+
+<p align="center">
+Building production-ready AI SaaS platforms, AI agents, RAG systems, automation workflows, and scalable full stack applications.
+</p>
 
 ---
 
-## About Me
-
-I help startups and businesses build **AI-powered SaaS platforms, MVPs, and scalable web applications** — from idea → development → deployment.
-
-With 5+ years of experience, I combine **full stack engineering + technical project leadership** to deliver reliable, production-ready systems faster.
-
-Riyadh, Saudi Arabia / Lahore, Pakistan  
-yassalahmad687@gmail.com  
-WhatsApp: +966543664833 
-
-
----
-
-## What I Do
-
-- Build **end-to-end SaaS products** (frontend + backend + deployment)
-- Develop **AI-powered applications** (LLMs, OpenAI, automation systems)
-- Launch **MVPs fast** to validate startup ideas
-- Design **scalable architectures** for real users
-- Manage delivery using **Agile + PMP® frameworks**
-- Implement **automation workflows** to reduce manual effort
-
----
-
-## Tech Stack
+<!-- ========================================= -->
+<!--               PROFILE BADGES             -->
+<!-- ========================================= -->
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,ts,js" />
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,fastapi" />
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase" />
-<br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,vercel,gcp" />
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,postman" />
+<img src="https://img.shields.io/badge/AI%20SaaS-Products-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLM-Engineering-111827?style=for-the-badge" />
+<img src="https://img.shields.io/badge/OpenAI-Integrations-10B981?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI-Agents-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-Systems-F59E0B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Automation-n8n%20%7C%20Workflows-2563EB?style=for-the-badge" />
 
 </p>
 
 ---
 
-## Featured Projects
+# About Me
 
-### 🔹 Bizly — SaaS Platform  
-Scalable SaaS platform with multi-device support  
-**Stack:** Nuxt.js, Django, Flutter  
-🌐 https://mybizly.com/
+I help startups and founders build **AI-powered products** that are scalable, modern, and ready for real users.
 
----
+My work focuses on:
 
-### 🔹 AI Chatbot Platform  
-AI chatbot with OpenAI integration & subscriptions  
-**Stack:** Python, Node.js, OpenAI  
-📱 https://play.google.com/store/apps/details?id=evolly.ai.chatbot.chatgpt  
+- AI SaaS Platforms
+- LLM Integrations
+- AI Agents & Automation
+- RAG Systems
+- Full Stack Web Applications
+- Startup MVP Development
+- Workflow Automation
+- AI Product Engineering
 
----
-
-### 🔹 PillDrop — Healthcare Platform  
-Secure healthcare system with scalable infrastructure  
-🌐 https://pilldrop.co.nz/
+I combine modern AI workflows with scalable full stack architecture using technologies like **Next.js, Python, LangChain, OpenAI, FastAPI, and cloud-native systems**.
 
 ---
 
-### 🔹 ZeroDocs — SaaS Platform  
-Subscription-based SaaS with optimized billing system  
-🌐 https://zerodocs.com/
+# Core Expertise
 
 ---
 
-## Project Management Expertise
+## AI / LLM Engineering
 
-- ClickUp → Asana migration (zero data loss)
-- Monday.com workflow setup & automation
-- Agile backlog management & sprint planning
-- Stakeholder communication & delivery control
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python" />
+
+</p>
+
+`OpenAI` • `GPT-4o` • `Claude` • `Gemini` • `LangChain` • `LlamaIndex` • `CrewAI` • `AutoGen`
+
+`RAG Systems` • `Pinecone` • `ChromaDB` • `Qdrant` • `FAISS`
 
 ---
 
-## Certifications
+## Full Stack Development
 
-- PMP® — Project Management Institute  
-- Cognitive Project Management in AI (CPMAI™)  
-- Agile Foundations — PMI  
-- Certified Node.js Developer  
-- Senior Python Developer  
+### Frontend
 
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,vue,nuxtjs" />
+</p>
 
+### Backend
 
-## Let's Work Together
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,flask,fastapi" />
+</p>
 
-If you're building:
+### Databases & Cloud
 
-✔ AI SaaS product  
-✔ MVP for your startup  
-✔ Automation system  
-✔ Scalable web application  
+<p align="left">
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,supabase,aws,docker,vercel" />
+</p>
 
-I can help you plan, build, and launch it successfully.
+### Automation
 
-Email: yassalahmad687@gmail.com  
-WhatsApp: +966543664833  
-Portfolio: https://yassal.lovable.app/
+`n8n` • `Zapier` • `Make` • `Flowise` • `LangFlow`
+
+---
+
+# Featured AI SaaS & Automation Projects
+
+---
+
+## AI-Powered Real Estate Investment Platform
+
+### Role
+**Full Stack Developer & AI Product Engineer**
+
+Modern AI-driven real estate investment platform enabling international users to explore, evaluate, and securely invest in properties.
+
+### Key Impact
+
+Simplified investment workflows  
+Enabled secure cross-border transactions  
+Improved investment decision-making  
+Reduced reliance on intermediaries  
+
+### Stack
+
+`Next.js` `React` `TypeScript` `.NET` `REST APIs`
+
+https://www.botobi.com/
+
+---
+
+## AI Customer Support Automation with n8n & APIs
+
+### Role
+**AI Automation Engineer**
+
+AI-powered support automation platform integrating workflows, APIs, and AI agents for scalable eCommerce operations.
+
+### Key Impact
+
+Reduced manual support workload  
+Automated refund & RMA operations  
+Improved customer response speed  
+Streamlined operational workflows  
+
+### Stack
+
+`n8n` `OpenAI` `Automation` `APIs`
+
+https://customaistudio.io/
+
+---
+
+## Multilingual AI Chatbot with RAG
+
+### Role
+**AI Full Stack Developer**
+
+Built multilingual AI chatbot with live product search and RAG-powered contextual responses.
+
+### Key Impact
+
+Improved customer support scalability  
+Enabled multilingual conversations  
+Reduced support costs  
+Enhanced customer experience  
+
+### Stack
+
+`LangChain` `OpenAI` `ChromaDB` `RAG` `HuggingFace`
+
+https://pizzafredag.dk/
+
+---
+
+## Autonomous AI Agents Platform
+
+### Role
+**AI Engineer**
+
+Developed autonomous AI agents with contextual memory, real-time communication, and voice-enabled interaction.
+
+### Key Impact
+
+Persistent AI memory systems  
+Autonomous task execution  
+Real-time AI communication  
+Voice-enabled interactions  
+
+### Stack
+
+`GPT-4o` `FastAPI` `LangChain` `WebRTC`
+
+https://boomi.com/
+
+---
+
+## AI Sales Agent System
+
+### Role
+**AI Automation Engineer**
+
+AI-powered sales automation platform for lead generation, nurturing, and qualification.
+
+### Key Impact
+
+Automated sales workflows  
+Reduced manual outreach effort  
+Improved lead qualification  
+Increased conversion efficiency  
+
+### Stack
+
+`OpenAI` `Twilio` `Supabase` `n8n`
+
+https://attio.com/
+
+---
+
+## Worklenz — AI Resource Management Platform
+
+### Role
+**Full Stack Developer**
+
+Modern resource management and productivity platform for teams and agencies.
+
+### Key Impact
+
+Improved project visibility  
+Centralized productivity workflows  
+Enhanced collaboration systems  
+Scalable SaaS infrastructure  
+
+### Stack
+
+`Next.js` `Python` `PostgreSQL`
+
+https://worklenz.com/
+
+---
+
+## Eduaide.ai — AI Education Platform
+
+### Role
+**AI Full Stack Developer**
+
+AI-driven education platform for lesson planning, content generation, and learning productivity.
+
+### Key Impact
+
+Streamlined educational workflows  
+Improved lesson generation speed  
+Enhanced teacher productivity  
+Scalable AI-powered education tools  
+
+### Stack
+
+`Next.js` `Node.js` `OpenAI`
+
+https://www.eduaide.ai/
+
+---
+
+# Engineering Approach
+
+```txt
+Discovery → Architecture → MVP → AI Integration → Deployment
+```
+
+I focus on building scalable, production-ready AI products that balance rapid execution with long-term maintainability.
+
+---
+
+# Why Startups Work With Me
+
+Strong AI + Full Stack engineering combination  
+Fast execution for MVPs and AI products  
+Production-ready architecture  
+Startup-focused product thinking  
+Scalable AI system design  
+Automation-first mindset  
+
+---
+
+# Current Focus
+
+Currently building and exploring:
+
+- AI Agents
+- Voice AI Systems
+- Multi-Agent Workflows
+- AI SaaS Products
+- RAG Architectures
+- Workflow Automation Systems
+- AI Product Infrastructure
+
+# Connect
+
+<p align="center">
+
+<a href="https://yassal.lovable.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=vercel" />
+</a>
+
+<a href="https://github.com/yassal-ahmad">
+  <img src="https://img.shields.io/badge/GitHub-yassal--ahmad-111827?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.upwork.com/freelancers/~016e34d115a4b3c431">
+  <img src="https://img.shields.io/badge/Upwork-Profile-14A800?style=for-the-badge&logo=upwork" />
+</a>
+
+</p>
+
+---
+
+# Positioning
+
+> Helping startups build AI products fast without sacrificing scalability.
+
+> Senior engineering execution without agency overhead.
+
+---
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=ahmadzaib&label=Profile%20Views&color=3B82F6&style=flat" />
+
+</p>
